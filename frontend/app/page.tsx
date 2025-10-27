@@ -5,7 +5,6 @@ import { type PolkadotSigner } from "polkadot-api";
 import { SelectAccount } from "@/components/SelectAccount";
 import { FindOpponent } from "@/components/stages/FindOpponent";
 import { GameBoard } from "@/components/game-board";
-import { DebugLog } from "@/components/debug-log";
 import { useGetPlayerGame, useGetGameState } from "@/lib/contract/hooks";
 import type { Game, GameStatus } from "@/lib/contract/types";
 
@@ -125,7 +124,6 @@ export default function Home() {
             refreshGameState={() => handleRefreshGameState(gameId)}
             addLog={addLog} 
           />
-          <DebugLog logs={logs} />
         </div>
       )}
     </main>

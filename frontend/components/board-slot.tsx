@@ -59,7 +59,7 @@ export function BoardSlot({
         className={`
           w-full aspect-[3/4] pixel-border p-2 flex flex-col justify-between relative
           ${isOpponent ? "bg-destructive/20 text-destructive" : "bg-primary/20 text-primary"}
-          ${isAttacking ? "attack-animation" : ""}
+          ${isAttacking ? (isOpponent ? "attack-animation-opponent" : "attack-animation") : ""}
           ${isTakingDamage ? "damage-animation" : ""}
           ${isDying ? "death-animation" : ""}
         `}

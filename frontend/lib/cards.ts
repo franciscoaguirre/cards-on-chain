@@ -8,6 +8,7 @@ export type CardKey =
   | "Twitter drama queen"
   | "The Yapper"
   | "Code purist"
+  | "Puffer"
   | "Degen";
 
 export interface CardConfig {
@@ -110,6 +111,17 @@ export const CARDS: Record<CardKey, CardConfig> = {
     attackDirection: "forward",
     specialEffect: "Decreases the health by 1 of a random unit on the board",
     image: "/cards/Degen.png",
+  },
+  Puffer: {
+    id: 9,
+    key: "Puffer",
+    name: "Puffer",
+    cost: 6,
+    health: 10,
+    attack: 10,
+    attackDirection: "forward",
+    specialEffect: "",
+    image: "/cards/Puffer.png"
   },
 };
 

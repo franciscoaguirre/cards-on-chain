@@ -242,6 +242,15 @@
   }
 }
 
+@keyframes attack-backward {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(40px);
+  }
+}
+
 @keyframes damage-shake {
   0%, 100% {
     transform: translateX(0);
@@ -291,6 +300,11 @@
 /* Animation classes */
 .attack-animation {
   animation: attack-forward 0.8s ease-in-out;
+  z-index: 10;
+}
+
+.attack-animation-opponent {
+  animation: attack-backward 0.8s ease-in-out;
   z-index: 10;
 }
 
